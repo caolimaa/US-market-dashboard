@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 06:48 UTC",
+  "updated": "2026-12-09 07:57 UTC",
   "indices": [
     {
       "ticker": "^VIX",
@@ -132,18 +132,18 @@
     {
       "ticker": "DX-Y.NYB",
       "name": "US Dollar Index",
-      "price": 104.816,
-      "daily_chg": 0.0726,
-      "intraday_chg": 0.0286,
-      "chg_5d": -0.0229,
+      "price": 104.759,
+      "daily_chg": 0.0181,
+      "intraday_chg": -0.0258,
+      "chg_5d": -0.0773,
       "ema9": "above_up",
       "ema21": "above_up",
       "ema50": "above_up",
       "sma150": "above_up",
       "sma200": "above_up",
-      "atr_multiple": 3.9432,
+      "atr_multiple": 3.8049,
       "rs_rating": 53,
-      "rs_sts_pct": 94
+      "rs_sts_pct": 93
     },
     {
       "ticker": "ARKK",
@@ -634,50 +634,50 @@
     {
       "ticker": "SOL-USD",
       "name": "Solana",
-      "price": 59.43,
-      "daily_chg": 0.3071,
-      "intraday_chg": -0.3706,
-      "chg_5d": -13.6125,
+      "price": 60.31,
+      "daily_chg": 1.1059,
+      "intraday_chg": 1.1046,
+      "chg_5d": 4.7366,
       "ema9": "below_down",
       "ema21": "below_down",
       "ema50": "below_down",
       "sma150": "below_down",
       "sma200": "below_down",
-      "atr_multiple": -4.8985,
-      "rs_rating": 29,
-      "rs_sts_pct": 51
+      "atr_multiple": -4.6455,
+      "rs_rating": 32,
+      "rs_sts_pct": 67
     },
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
-      "price": 47494.8516,
-      "daily_chg": 0.1929,
-      "intraday_chg": 0.4239,
-      "chg_5d": -9.981,
+      "price": 48261.6719,
+      "daily_chg": 2.0385,
+      "intraday_chg": 2.0453,
+      "chg_5d": 6.401,
       "ema9": "below_down",
       "ema21": "below_down",
       "ema50": "below_down",
       "sma150": "below_down",
       "sma200": "below_down",
-      "atr_multiple": -5.4064,
-      "rs_rating": 23,
-      "rs_sts_pct": 46
+      "atr_multiple": -5.0806,
+      "rs_rating": 27,
+      "rs_sts_pct": 70
     },
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
-      "price": 1414.5,
-      "daily_chg": -1.9139,
-      "intraday_chg": -0.9875,
-      "chg_5d": -12.1949,
+      "price": 1438.25,
+      "daily_chg": 0.6592,
+      "intraday_chg": 0.6749,
+      "chg_5d": 1.8338,
       "ema9": "below_down",
       "ema21": "below_down",
       "ema50": "below_down",
       "sma150": "below_down",
       "sma200": "below_down",
-      "atr_multiple": -4.9535,
-      "rs_rating": 28,
-      "rs_sts_pct": 69
+      "atr_multiple": -4.6519,
+      "rs_rating": 31,
+      "rs_sts_pct": 100
     }
   ],
   "thematic": [
