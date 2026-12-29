@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 03:47 UTC",
+  "updated": "2026-12-29 04:14 UTC",
   "indices": [
     {
       "ticker": "^VIX",
@@ -132,18 +132,18 @@
     {
       "ticker": "DX-Y.NYB",
       "name": "US Dollar Index",
-      "price": 106.473,
-      "daily_chg": 0.3894,
-      "intraday_chg": 0.1072,
-      "chg_5d": 0.1722,
+      "price": 106.448,
+      "daily_chg": 0.3658,
+      "intraday_chg": 0.0837,
+      "chg_5d": 0.1486,
       "ema9": "above_up",
       "ema21": "above_up",
       "ema50": "above_up",
       "sma150": "above_up",
       "sma200": "above_up",
-      "atr_multiple": 4.5448,
+      "atr_multiple": 4.5035,
       "rs_rating": 53,
-      "rs_sts_pct": 68
+      "rs_sts_pct": 66
     },
     {
       "ticker": "ARKK",
@@ -634,50 +634,50 @@
     {
       "ticker": "SOL-USD",
       "name": "Solana",
-      "price": 60.26,
-      "daily_chg": 0.8589,
-      "intraday_chg": 0.4115,
-      "chg_5d": 1.8851,
+      "price": 60.15,
+      "daily_chg": 0.6748,
+      "intraday_chg": 0.2282,
+      "chg_5d": 1.6991,
       "ema9": "above_up",
       "ema21": "below_down",
       "ema50": "below_down",
       "sma150": "below_down",
       "sma200": "below_down",
-      "atr_multiple": -2.0998,
+      "atr_multiple": -2.1405,
       "rs_rating": 52,
-      "rs_sts_pct": 84
+      "rs_sts_pct": 83
     },
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
-      "price": 49080.4219,
-      "daily_chg": -0.318,
-      "intraday_chg": 0.2347,
-      "chg_5d": 4.4291,
+      "price": 49175.8398,
+      "daily_chg": -0.1242,
+      "intraday_chg": 0.4295,
+      "chg_5d": 4.6322,
       "ema9": "above_up",
       "ema21": "above_up",
       "ema50": "below_down",
       "sma150": "below_down",
       "sma200": "below_down",
-      "atr_multiple": -2.7605,
+      "atr_multiple": -2.7172,
       "rs_rating": 54,
       "rs_sts_pct": 75
     },
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
-      "price": 1582.37,
-      "daily_chg": 0.3054,
-      "intraday_chg": 0.6055,
-      "chg_5d": 3.8224,
+      "price": 1580.45,
+      "daily_chg": 0.1837,
+      "intraday_chg": 0.4834,
+      "chg_5d": 3.6964,
       "ema9": "above_up",
       "ema21": "above_up",
       "ema50": "below_down",
       "sma150": "below_down",
       "sma200": "below_down",
-      "atr_multiple": -0.5379,
+      "atr_multiple": -0.5606,
       "rs_rating": 60,
-      "rs_sts_pct": 78
+      "rs_sts_pct": 77
     }
   ],
   "thematic": [
