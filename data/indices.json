@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 02:03 UTC",
+  "updated": "2027-01-02 02:43 UTC",
   "indices": [
     {
       "ticker": "^VIX",
@@ -634,50 +634,50 @@
     {
       "ticker": "SOL-USD",
       "name": "Solana",
-      "price": 58.11,
-      "daily_chg": -2.7634,
-      "intraday_chg": -0.785,
-      "chg_5d": -2.7396,
+      "price": 58.05,
+      "daily_chg": -2.8638,
+      "intraday_chg": -0.8875,
+      "chg_5d": -2.84,
       "ema9": "below_down",
       "ema21": "below_down",
       "ema50": "below_down",
       "sma150": "below_down",
       "sma200": "below_down",
-      "atr_multiple": -2.2654,
+      "atr_multiple": -2.2875,
       "rs_rating": 51,
-      "rs_sts_pct": 83
+      "rs_sts_pct": 82
     },
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
-      "price": 47181.5195,
-      "daily_chg": -4.3421,
-      "intraday_chg": -0.3294,
-      "chg_5d": -4.1746,
+      "price": 47252.1992,
+      "daily_chg": -4.1988,
+      "intraday_chg": -0.1801,
+      "chg_5d": -4.0311,
       "ema9": "below_down",
       "ema21": "below_down",
       "ema50": "below_down",
       "sma150": "below_down",
       "sma200": "below_down",
-      "atr_multiple": -2.6638,
+      "atr_multiple": -2.6322,
       "rs_rating": 51,
-      "rs_sts_pct": 66
+      "rs_sts_pct": 67
     },
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
-      "price": 1546.99,
-      "daily_chg": -3.1684,
-      "intraday_chg": -0.1119,
-      "chg_5d": -1.9373,
+      "price": 1545.0601,
+      "daily_chg": -3.2892,
+      "intraday_chg": -0.2365,
+      "chg_5d": -2.0597,
       "ema9": "below_down",
       "ema21": "below_down",
       "ema50": "below_down",
       "sma150": "below_down",
       "sma200": "below_down",
-      "atr_multiple": -0.5456,
+      "atr_multiple": -0.5722,
       "rs_rating": 57,
-      "rs_sts_pct": 69
+      "rs_sts_pct": 68
     }
   ],
   "thematic": [
